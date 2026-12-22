@@ -1,12 +1,16 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suriçi, Diyarbakır – Through Time</title>
+
 <style>
-/* 
 body {
   font-family: Arial, sans-serif;
   background: #f5f5f5;
   padding: 20px;
+  margin: 0;
 }
 
 .viewer {
@@ -14,7 +18,9 @@ body {
   margin: auto;
 }
 
-h2 { font-size: 22px; }
+h2 {
+  font-size: 22px;
+}
 
 .image-container {
   width: 100%;
@@ -57,32 +63,37 @@ button:disabled {
   display: flex;
   justify-content: center;
   gap: 10px;
+  flex-wrap: wrap;
 }
 
 .year-buttons button.active {
   background: #222;
   color: white;
-} */
+}
 </style>
 </head>
+
 <body>
 
-<!-- 
 <div class="viewer">
   <h2>Suriçi, Diyarbakır</h2>
+
   <div class="image-container">
-    <img id="satellite" src="https://raw.githubusercontent.com/mhunterhart/sur-comparison/main/2015-07.jpg">
+    <img id="satellite"
+      src="https://raw.githubusercontent.com/mhunterhart/sur-comparison/main/2015-07.jpg"
+      alt="Historical satellite imagery of Suriçi, Diyarbakır">
   </div>
+
   <div class="controls">
     <button id="prev">← Previous</button>
     <span id="year">July 2015</span>
     <button id="next">Next →</button>
   </div>
+
   <div class="year-buttons" id="yearButtons"></div>
-</div> -->
+</div>
 
 <script>
-// 
 const years = [
   {
     label: "July 2015",
